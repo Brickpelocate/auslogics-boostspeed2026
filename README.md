@@ -8,7 +8,7 @@ The software helps identify performance issues, remove accumulated junk files, o
 
 ---
 
-[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](#)
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest)
 
 ### Key Features
 

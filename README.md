@@ -1,6 +1,6 @@
 # Auslogics BoostSpeed 14 · 2026
 
-<img src="https://cdn-uat.ccleaner.com/site/0uhgrf0l/ccleaner-pro-challenge-screen.png" width="60%" />
+<img src="https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/24041aaa-9b7f-4646-9f81-a46c97b45363.png" width="60%" />
 
 **Auslogics BoostSpeed 14** is an advanced PC optimization and system maintenance solution designed to improve Windows performance, clean unnecessary files and keep computers running smoothly. It combines system diagnostics, disk cleanup, registry maintenance, privacy protection and performance optimization tools in one convenient interface.
 
